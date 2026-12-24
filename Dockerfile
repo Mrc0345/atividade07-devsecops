@@ -1,6 +1,6 @@
 # BuildKit: cache Maven local ao build, sem frontend remoto mutavel.
 # Builder: Maven 3.9.11 / Java 21, pinned by manifest digest.
-FROM maven@sha256:922927df2c662cdd47ddb116443d6bec4696cfae3de1a0ddac8fcc7b87ce61ae AS build
+FROM maven@sha256:d83a21e811015316979636601b39ad091a98b3dd544268e4ebb3521401daa6b4 AS build
 WORKDIR /build
 COPY pom.xml ./
 COPY src ./src
